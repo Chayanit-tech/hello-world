@@ -1,0 +1,32 @@
+.center-img {
+  display: block;       
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#myDiv {
+  border: 5px outset purple;
+  background-color: pink;
+  text-align: center;
+}
+
+#myName {
+  color: blue;
+}
+
+#myBackground{
+  background-color:powderblue;
+}
+
+.paragraph{
+  font-size: 20px;
+}
+
+.topic{
+  font-size: 25px;
+}
+
+.fontStyle {
+  font-style: oblique;
+}
